@@ -1,0 +1,54 @@
+body{
+    background-color: burlywood;
+    font-size: 20px;
+    text-align: center;
+}
+.caja{
+    background-color: beige;
+    width: 1200px;
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+.contenedor{
+    background-color: darkslategray;
+    width: 1200px;
+    margin: auto;
+    height: 300px;
+}
+.card{
+    display:inline-block;
+    width: 300px;
+    background-color: aquamarine;
+    padding: 10px;
+    margin-top: 30px;
+}
+@media(max-width:768px){
+    body{
+        background-color: bisque;
+    }
+
+.caja{width:90%;}
+
+.contenedor{
+    width: 100%;
+    padding: 10px;
+    height: 750px;
+}
+.card{
+    display:block;
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+}
+.caja1{
+background-color: aqua;
+}
+.card2{
+    background-color: cornflowerblue;
+}
+.card3{
+    background-color: darkgray;
+}
+
+}
